@@ -1,11 +1,26 @@
-<div align="center">
+# BodyOS
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+**BodyOS** 是一款本地优先（Local-first）、完全离线的原生 Android 个人运动、力量训练、跑步、饮食营养与恢复管理系统，使用 Kotlin、Jetpack Compose、Material Design 3、Room Database 与 DataStore 构建。
 
-  <h1>Built with AI Studio</h2>
+## 核心能力
+- **长期灵活的计划引擎**：`Program → Phase → Week → Day → Session → Exercise → Set`，支持 12 周初始减脂计划确认、延长至 24 周、缩短周期、切换无限期维持/增肌/备赛/恢复阶段、减量周调整、训练日移动/交换、跳过/补做、计划副本/模板与修改历史，亦支持无活动计划直接自由记录。
+- **自适应力量训练**：支持训前疲劳与状态评估（良好/一般/比较疲劳/严重疲劳）并给出可确认/修改/拒绝的卧推及通用动作调整方案；绝不覆盖原始计划模板，不将疲劳降重（如 50kg × 4 × 12）判为失败；支持单手大按钮加减重量/次数、可选 RIR/RPE、热身/正式组切换、自动填充上次重量、复制上一组、组间休息倒计时及 App 退出后未完成训练恢复。
+- **跑步与多模型心率区间**：手动记录距离、时长、配速、心率、步频、爬升、RPE 与 PB；独立保存最大心率百分比、储备心率法、乳酸阈心率法与自定义四套心率区间模型。
+- **快照保护的饮食与营养规则**：内置常见中国食物库与估算来源标注、常用早餐/晚餐一键模板、复制昨日饮食与手动录入；历史饮食记录保存营养快照，历史日期营养目标支持锁定，后续编辑食物或营养规则绝不篡改过往数据。
+- **趋势分析与动态热量建议引擎**：原生 Compose Canvas 趋势图（体重+7日均值、腰围、热量/蛋白、卧推估算 1RM、肌群组数、周跑量、静息心率与睡眠）；可配置规则引擎在数据不足时明确提示不生成误导建议，且绝不自动修改用户目标。
+- **数据主权与离线备份**：100% 离线运行，个人数据与体态照片（Android Photo Picker）仅保存在本地；支持完整 JSON 备份与版本校验/去重恢复，以及训练/饮食/体测 CSV 导出。
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## 设计与开发规范
+- [全局 UI/UX 设计与长期开发规范](docs/UI_UX_GUIDELINES.md)（P0/P1/P2 渐进式披露、智能组件选型、移动端键盘安全表单与 10 项自查清单）
+- [设计系统与公共组件库](docs/DESIGN_SYSTEM.md)
+- [架构与产品设计文档](DESIGN.md)
+- [仓库开发守则（AGENTS.md）](AGENTS.md)
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## 构建与测试
+```bash
+# 编译 Debug APK
+gradle :app:assembleDebug
 
-</div>
+# 运行单元测试与全量验收 Robolectric 集成测试
+gradle :app:testDebugUnitTest
+```

@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">BodyOS</string>
+    <string name="nav_today">今日</string>
+    <string name="nav_training">训练</string>
+    <string name="nav_nutrition">饮食</string>
+    <string name="nav_trends">趋势</string>
+    <string name="nav_profile">我的</string>
+
+    <string name="onboarding_title">初始化 BodyOS</string>
+    <string name="onboarding_subtitle">确认开始日期以创建默认 12 周减脂计划，或暂不启用计划直接自由记录。</string>
+    <string name="onboarding_start_with_plan">确认并启用 12 周计划</string>
+    <string name="onboarding_start_free">跳过计划，直接自由记录</string>
+
+    <string name="action_save">保存</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_confirm">确认</string>
+    <string name="action_delete">删除</string>
+    <string name="action_edit">编辑</string>
+    <string name="action_add">添加</string>
+    <string name="action_close">关闭</string>
+    <string name="action_back">返回</string>
+
+    <string name="cd_back">返回上一页</string>
+    <string name="cd_settings">设置</string>
+    <string name="cd_add_workout">新增训练</string>
+    <string name="cd_add_food">记录饮食</string>
+    <string name="cd_log_weight">记录体重</string>
+    <string name="cd_swap_day">交换训练日</string>
+    <string name="cd_start_workout">开始训练</string>
+</resources>

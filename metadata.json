@@ -1,0 +1,6 @@
+{
+  "name": "BodyOS",
+  "description": "本地优先的个人运动、力量训练、跑步、饮食营养与身体恢复管理系统",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
